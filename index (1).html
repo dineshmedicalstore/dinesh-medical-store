@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="दिनेश मेडिकल स्टोर, लखीमपुर खीरी। दवाइयों और स्वास्थ्य संबंधी उत्पादों की उपलब्धता के लिए संपर्क करें।">
+  <meta name="theme-color" content="#087c55">
+  <title>दिनेश मेडिकल स्टोर | लखीमपुर खीरी</title>
+  <style>
+    :root { --green:#087c55; --deep:#064b37; --lime:#8bdc45; --ink:#17352b; --pale:#effaf3; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,"Noto Sans Devanagari","Mangal",sans-serif; color:var(--ink); background:#f7fbf8; line-height:1.6; }
+    a { color:inherit; }
+    .topbar { background:var(--deep); color:#fff; padding:9px 5%; text-align:center; font-size:14px; }
+    header { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.96); box-shadow:0 2px 14px #0b55301a; }
+    .nav { max-width:1160px; margin:auto; padding:12px 22px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { color:var(--deep); font-weight:800; font-size:clamp(18px,3vw,25px); text-decoration:none; }
+    .brand small { display:block; color:#547267; font-size:11px; font-weight:500; letter-spacing:.3px; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; }
+    nav a { text-decoration:none; font-size:14px; font-weight:700; }
+    nav a:hover { color:var(--green); }
+    .hero { max-width:1200px; margin:22px auto 0; padding:0 18px; }
+    .hero img { width:100%; display:block; border-radius:20px; box-shadow:0 12px 32px #0a51301c; }
+    .intro { max-width:1000px; margin:38px auto; padding:0 22px; text-align:center; }
+    h1,h2 { color:var(--deep); line-height:1.3; }
+    h1 { font-size:clamp(26px,4vw,40px); margin:0 0 12px; }
+    .intro p { font-size:18px; margin:8px auto; max-width:820px; }
+    .section { max-width:1160px; margin:42px auto; padding:0 22px; }
+    .section-title { text-align:center; margin-bottom:22px; }
+    .section-title h2 { font-size:clamp(24px,3vw,32px); margin:0 0 5px; }
+    .section-title p { color:#59756a; margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .card { background:#fff; border:1px solid #dceee2; border-radius:16px; padding:22px; box-shadow:0 5px 18px #0a51300b; }
+    .card .symbol { width:46px; height:46px; display:grid; place-items:center; border-radius:14px; background:#e7f8e8; color:var(--green); font-size:25px; margin-bottom:10px; }
+    .card h3 { margin:0 0 6px; color:var(--deep); font-size:19px; }
+    .card p { margin:0; color:#5c7168; font-size:14px; }
+    .poster-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; align-items:start; }
+    .poster { margin:0; background:#fff; padding:10px; border-radius:16px; box-shadow:0 5px 20px #0a513018; }
+    .poster img { width:100%; height:auto; display:block; border-radius:10px; }
+    .poster figcaption { padding:8px 5px 2px; font-weight:700; text-align:center; color:var(--deep); }
+    .contact-wrap { background:linear-gradient(135deg,#eaf8ee,#fff); border:1px solid #d8eddf; border-radius:22px; padding:28px; display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center; }
+    .contact-wrap h2 { margin:0 0 12px; }
+    .detail { margin:9px 0; }
+    .detail strong { color:var(--deep); }
+    .cta { display:inline-flex; align-items:center; justify-content:center; gap:9px; background:#128c50; color:white; padding:13px 20px; border-radius:999px; font-weight:800; text-decoration:none; box-shadow:0 5px 14px #087c5530; }
+    .cta:hover { background:#066c43; }
+    .note { font-size:12px; color:#667a71; margin-top:14px; }
+    .contact-actions { display:flex; justify-content:center; align-items:center; gap:20px; flex-wrap:wrap; padding:26px; background:linear-gradient(135deg,#eaf8ee,#fff); border:1px solid #d8eddf; border-radius:22px; }
+    .contact-actions .cta { min-width:245px; text-align:center; }
+    .whatsapp-btn { background:#128c50; }
+    .maps-btn { background:#087c55; }
+    .contact-note { max-width:900px; margin:12px auto 0; text-align:center; }
+
+    footer { margin-top:50px; padding:25px 18px; text-align:center; background:var(--deep); color:#e9fff0; font-size:13px; }
+    @media (max-width:760px) {
+      .nav { align-items:flex-start; flex-direction:column; padding:12px 16px; }
+      nav { gap:12px; }
+      nav a { font-size:13px; }
+      .hero { margin-top:12px; padding:0 10px; }
+      .hero img { border-radius:12px; }
+      .cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+      .card { padding:16px; }
+      .poster-grid { grid-template-columns:1fr; }
+      .contact-wrap { grid-template-columns:1fr; padding:21px; }
+      .intro p { font-size:16px; }
+      .contact-actions { flex-direction:column; padding:20px; }
+      .contact-actions .cta { width:100%; max-width:340px; }
+    }
+    @media (max-width:390px) { .cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">लखीमपुर खीरी, उत्तर प्रदेश · आपका स्वास्थ्य, हमारी प्राथमिकता</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home">दिनेश मेडिकल स्टोर<small>DINESH MEDICAL STORE</small></a>
+      <nav aria-label="मुख्य मेन्यू">
+        <a href="#home">होम</a>
+        <a href="#services">हमारी सेवाएँ</a>
+        <a href="#posters">पोस्टर</a>
+        <a href="#contact">संपर्क करें</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-label="दिनेश मेडिकल स्टोर बैनर">
+      <img src="images/banner-hindi.png" alt="दिनेश मेडिकल स्टोर — आपका स्वास्थ्य, हमारी प्राथमिकता">
+    </section>
+
+    <section class="intro">
+      <h1>आपका स्वास्थ्य, हमारी प्राथमिकता।</h1>
+      <p>आपकी दवाइयों और रोजमर्रा की स्वास्थ्य संबंधी जरूरतों के लिए हम आपकी सेवा में उपस्थित हैं।</p>
+      <p>दिनेश मेडिकल स्टोर, लखीमपुर खीरी में आपको गुणवत्तापूर्ण उत्पाद, विश्वसनीय सेवा और बेहतर ग्राहक सुविधा प्रदान करने का प्रयास करता है।</p>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-title">
+        <h2>हमारी सेवाएँ</h2>
+        <p>आपकी रोजमर्रा की स्वास्थ्य संबंधी जरूरतों के लिए</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="symbol">℞</div><h3>डॉक्टर के पर्चे पर मिलने वाली दवाइयाँ</h3><p>प्रिस्क्रिप्शन के अनुसार दवाइयों की उपलब्धता के लिए संपर्क करें।</p></article>
+        <article class="card"><div class="symbol">♥</div><h3>स्वास्थ्य एवं वेलनेस उत्पाद</h3><p>स्वास्थ्य और सामान्य देखभाल से जुड़े उत्पाद।</p></article>
+        <article class="card"><div class="symbol">♧</div><h3>शिशु एवं मातृत्व देखभाल</h3><p>माँ और शिशु की देखभाल से जुड़े उत्पाद।</p></article>
+        <article class="card"><div class="symbol">✚</div><h3>व्यक्तिगत देखभाल एवं स्वच्छता</h3><p>रोजमर्रा की व्यक्तिगत देखभाल के उत्पाद।</p></article>
+        <article class="card"><div class="symbol">＋</div><h3>रोजमर्रा के स्वास्थ्य संबंधी जरूरी उत्पाद</h3><p>दैनिक जरूरतों के स्वास्थ्य उत्पाद।</p></article>
+        <article class="card"><div class="symbol">◉</div><h3>नेत्र (आँख) संबंधी दवाइयाँ</h3><p>आँखों से संबंधित दवाइयों की उपलब्धता के लिए पूछें।</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="posters">
+      <div class="section-title">
+        <h2>हमारे बारे में और सेवाएँ</h2>
+        <p>दिनेश मेडिकल स्टोर के हिंदी पोस्टर</p>
+      </div>
+      <div class="poster-grid">
+        <figure class="poster">
+          <img src="images/services-hindi.png" alt="दवाइयाँ, वेलनेस, शिशु देखभाल और नेत्र संबंधी दवाइयों का पोस्टर" loading="lazy">
+          <figcaption>हमारी सेवाओं की पूरी जानकारी</figcaption>
+        </figure>
+        <figure class="poster">
+          <img src="images/contact-hindi.png" alt="दिनेश मेडिकल स्टोर का हिंदी संपर्क पोस्टर" loading="lazy">
+          <figcaption>संपर्क जानकारी</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-title">
+        <h2>हमसे संपर्क करें</h2>
+        <p>दवाइयों की उपलब्धता और दुकान तक पहुँचने के लिए</p>
+      </div>
+      <div class="contact-actions">
+        <a class="cta whatsapp-btn" href="https://wa.me/918957666812?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%A6%E0%A4%B5%E0%A4%BE%E0%A4%88%20%E0%A4%95%E0%A5%80%20%E0%A4%89%E0%A4%AA%E0%A4%B2%E0%A4%AC%E0%A5%8D%E0%A4%A7%E0%A4%A4%E0%A4%BE%20%E0%A4%95%E0%A5%87%20%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%87%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4" target="_blank" rel="noopener">WhatsApp पर पूछताछ करें</a>
+        <a class="cta maps-btn" href="https://maps.app.goo.gl/KGoNV3WV7NrwSV32A" target="_blank" rel="noopener">Google Maps पर रास्ता देखें</a>
+      </div>
+      <p class="note contact-note">WhatsApp पर दवाइयों की उपलब्धता संबंधी पूछताछ करें। दवाइयों की बिक्री और वितरण लागू नियमों, वैध लाइसेंस तथा आवश्यक प्रिस्क्रिप्शन सत्यापन के अधीन होंगे।</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> दिनेश मेडिकल स्टोर · लखीमपुर खीरी, उत्तर प्रदेश</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
